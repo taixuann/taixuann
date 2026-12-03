@@ -1,54 +1,36 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0ea5e9&height=160&section=header&text=Hi,%20I'm%20Tai&fontSize=42&fontColor=ffffff&fontAlignY=38)
+## Hi, I'm Tai
 
-# 👋 About Me
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=flat-square)](https://taixuann.github.io/academic-portfolio/)
 
-Hi, my name is **Nguyen Xuan Tai**, but you can call me **Tai** for short.
+Materials scientist from Hanoi. I graduated from the **University of Science and Technology of Hanoi (USTH)** in Advanced Materials Science and Nanotechnology.
 
-I recently graduated from the **University of Science and Technology of Hanoi (USTH)**, where I majored in **Advanced Materials Science and Nanotechnology**.
+📌 **Currently looking for a PhD position** in molecular electronics and neuromorphic devices.
 
-I don't have a formal background in coding or tool development. But with how fast AI is moving, I've found I can still build small, quite unique tools of my own. Most of them help with academic work: writing, planning research proposals, and supporting day-to-day research tasks.
+I'm not a trained programmer. I build small tools for my own research with AI as my copilot, and I stay the pilot.
 
-I treat AI as my **copilot**, while I stay the **pilot**. ✈️
+### Research
 
-If any of my work looks interesting to you, please feel free to use it!
+I study **molecular and polymer electronics**, mainly **polydopamine (PDA) memristors**: how charge and protons move across these thin films, and whether they can act like synapses for brain-inspired computing.
 
-# 🛠️ What I'm Building
+- **PDA crossbar devices** (USTH, 2025 – now). I make PDA crossbar memory junctions and measure their switching, charge transport, endurance and retention. I also wrote LabVIEW routines that automate the pulse measurements.
+- **Visiting research scholar** (Guangdong Technion – Israel Institute of Technology, 2026). I measured short-term plasticity and paired-pulse facilitation in volatile PDA memristors, and ran XPS on the films.
+- **Low-temperature cryostat** (USTH, 2025 – 2026). I led a team that designed and built a cryostat for electrical measurements, using Python heat-transfer simulations to guide the design.
+- **Plasmonic simulation** (USTH, 2024 – 2025). I modeled Au and Au@Ag nanosphere arrays in Lumerical FDTD to study their optical and thermal behavior.
 
-| Project | What it does |
-|---|---|
-| 🔬 [**RawView**](https://github.com/taixuann/raw-viewer) | An offline, read-only viewer and CLI for lab instrument raw data, with publication-style plots. |
-| 🧭 [**rstack**](https://github.com/taixuann/rstack) | A Claude Code / Codex plugin that guides a research project from first idea to publication. |
-| 🎓 [**academic-portfolio**](https://github.com/taixuann/academic-portfolio) | My personal academic website. |
-| 📝 [**typst-usth-template**](https://github.com/taixuann/typst-usth-template) | A Typst thesis template for USTH students. |
+### Publications
 
-# 💻 Tools I Use
+- **Nguyen, T. X.**, Le, T., Tran, V. T., Nguyen, Q. *Electric Field-Driven Interfacial Proton-Coupled Electron Transfer in Protonated Polydopamine Junctions.* Submitted to *Nano Letters*.
 
-**Research & Writing**
+### What I'm building
 
-![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
-![Typst](https://img.shields.io/badge/typst-%23239DAD.svg?style=for-the-badge&logo=typst&logoColor=white)
-![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
+- [**RawView**](https://github.com/taixuann/raw-viewer): an offline, read-only viewer and CLI for lab instrument raw data, with publication-style plots.
+- [**rstack**](https://github.com/taixuann/rstack): a Claude Code / Codex plugin that guides a research project from first idea to publication.
+- [**typst-usth-template**](https://github.com/taixuann/typst-usth-template): a Typst thesis template for USTH students.
+- [**academic-portfolio**](https://github.com/taixuann/academic-portfolio): my personal academic website.
 
-**AI Copilots**
+### My copilots
 
-![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-222222?style=flat-square&logo=claude&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-222222?style=flat-square)
 
-**Languages & Frameworks** (built with my copilot)
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
-![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white)
-![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-# 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=taixuann&theme=tokyonight&hide_border=true&show_icons=true)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=taixuann&theme=tokyonight&hide_border=true&layout=compact)
+If anything here helps your work, feel free to use it.

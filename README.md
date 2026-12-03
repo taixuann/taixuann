@@ -16,19 +16,7 @@ I'm interested in charge transport at interfaces: how conductive states form, re
 
 Research has two kinds of work: the thinking (what to ask, how to design the experiment, what the result means) and the routine (parsing instrument files, plotting, formatting, drafting). I build small tools so AI can take more of the routine, and I can spend more of my time on the thinking. I make the decisions; the tools just clear the way.
 
-```mermaid
-flowchart LR
-    Q["Research question"] --> T["Think: design the experiment"]
-    T --> R["Routine: parse, plot, format, draft"]
-    R --> I["Interpret the result"]
-    I --> Q
-    AI(["AI copilot"]) -.-> R
-    classDef human fill:#f2f2f2,stroke:#333,color:#111;
-    classDef ai fill:#333,stroke:#333,color:#fff;
-    class Q,T,I human;
-    class R human;
-    class AI ai;
-```
+![Diagram: research question, think, routine work, interpret; an AI copilot supports only the routine step](why-i-build.svg)
 
 **Where this shows up**
 - **RawView** reads lab instrument files, so plotting isn't a manual step.

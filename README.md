@@ -4,18 +4,13 @@
 
 Materials scientist from Hanoi. I graduated from the **University of Science and Technology of Hanoi (USTH)** in Advanced Materials Science and Nanotechnology.
 
-📌 **Currently looking for a PhD position** in molecular electronics and neuromorphic devices.
+📌 **Currently applying to PhD programs.**
 
 I'm not a trained programmer. I build small tools for my own research with AI as my copilot, and I stay the pilot.
 
 ### Research
 
-I study **molecular and polymer electronics**, mainly **polydopamine (PDA) memristors**: how charge and protons move across these thin films, and whether they can act like synapses for brain-inspired computing.
-
-- **PDA crossbar devices** (USTH, 2025 – now). I make PDA crossbar memory junctions and measure their switching, charge transport, endurance and retention. I also wrote LabVIEW routines that automate the pulse measurements.
-- **Visiting research scholar** (Guangdong Technion – Israel Institute of Technology, 2026). I measured short-term plasticity and paired-pulse facilitation in volatile PDA memristors, and ran XPS on the films.
-- **Low-temperature cryostat** (USTH, 2025 – 2026). I led a team that designed and built a cryostat for electrical measurements, using Python heat-transfer simulations to guide the design.
-- **Plasmonic simulation** (USTH, 2024 – 2025). I modeled Au and Au@Ag nanosphere arrays in Lumerical FDTD to study their optical and thermal behavior.
+I'm interested in charge transport at interfaces: how conductive states form, relax, and can be controlled. So far I've worked on plasmonic FDTD simulation, a home-built 80 K cryostat, and resistive switching in polydopamine films. Details are on my [portfolio](https://taixuann.github.io/academic-portfolio/).
 
 ### Publications
 

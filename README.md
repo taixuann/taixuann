@@ -1,6 +1,6 @@
 ## Hi, I'm Tai
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=flat-square)](https://taixuann.github.io/academic-portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=flat-square)](https://taixuann.github.io/)
 
 Materials scientist from Hanoi. I graduated from the **University of Science and Technology of Hanoi (USTH)** in Advanced Materials Science and Nanotechnology.
 
@@ -10,7 +10,7 @@ I'm not a trained programmer. I build small tools for my own research with AI as
 
 ### Research
 
-I'm interested in charge transport at interfaces: how conductive states form, relax, and can be controlled. So far I've worked on plasmonic FDTD simulation, a home-built 80 K cryostat, and resistive switching in polydopamine films. Details are on my [portfolio](https://taixuann.github.io/academic-portfolio/).
+I'm interested in charge transport at interfaces: how conductive states form, relax, and can be controlled. So far I've worked on plasmonic FDTD simulation, a home-built 80 K cryostat, and resistive switching in polydopamine films. Details are on my [portfolio](https://taixuann.github.io/).
 
 ### Why I build
 
@@ -33,7 +33,7 @@ Others are doing the same: in a Nature Chemical Engineering study of a self-driv
 - [**RawView**](https://github.com/taixuann/raw-viewer): an offline, read-only viewer and CLI for lab instrument raw data, with publication-style plots.
 - [**rstack**](https://github.com/taixuann/rstack): a Claude Code / Codex plugin that guides a research project from first idea to publication.
 - [**typst-usth-template**](https://github.com/taixuann/typst-usth-template): a Typst thesis template for USTH students.
-- [**academic-portfolio**](https://github.com/taixuann/academic-portfolio): my personal academic website.
+- [**taixuann.github.io**](https://github.com/taixuann/taixuann.github.io): my personal academic website.
 
 ### My copilots
 
